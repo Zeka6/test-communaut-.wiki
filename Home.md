@@ -10,4 +10,4 @@ Vous trouverez ici les règles qui régissent notre serveur. Veuillez les lire a
 Nous vous remercions de respecter ces règlements pour maintenir une bonne ambiance sur le serveur.
 
 * [Règlement HRP / Lexique ](https://github.com/Zeka6/test-communaut-/wiki/R%C3%A8glement-HRP---Lexique)
-* Règlement RP
+* [Règlement RolePlay](https://github.com/Zeka6/test-communaut-/wiki/R%C3%A8glement-RolePlay)
