@@ -34,5 +34,4 @@
   | Trash du serveur Seizen | Tout trash du serveur Seizen sur d'autres Discord/Forums entrainera un banissement et blacklist de Seizen
 
 <!--EndFragment-->
-</body>
-</html>
+
