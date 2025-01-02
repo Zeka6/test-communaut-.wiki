@@ -1,5 +1,5 @@
 
--- | -- | --
+
   | Lexique HRP
   | Nom | Règles
   | Vocabulaire | Votre vocabulaire doit être approprié a l'univers de Naruto (pas de wesh, pas d'insulte et parler en francais car serveur FR) Que ce soit par tchat ou bien par vocal, vous devez respecter les autres personnes sur le serveur ! Aucune forme de discrimination ou d'harcèlement ( Racisme, sexisme, etc.. ), ne sera toléré sous peine de SANCTIONS ( Ban définitif du serveur ) .
