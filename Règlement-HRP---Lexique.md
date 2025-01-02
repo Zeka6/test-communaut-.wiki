@@ -1,7 +1,6 @@
 
 
-  | Lexique HRP
-  | Nom | Règles
+ | Nom | Règles
   | Vocabulaire | Votre vocabulaire doit être approprié a l'univers de Naruto (pas de wesh, pas d'insulte et parler en francais car serveur FR) Que ce soit par tchat ou bien par vocal, vous devez respecter les autres personnes sur le serveur ! Aucune forme de discrimination ou d'harcèlement ( Racisme, sexisme, etc.. ), ne sera toléré sous peine de SANCTIONS ( Ban définitif du serveur ) .
   | Nom RP | L'utilisation d'un prénom et nom déjà présent dans l'anime est strictement interdite. Exemple : Naruto , Sasuke etc . La modération peut exiger un changement de nom si celui-ci est jugé non conforme.
   | Le Sexisme/Harcèlement | Des attitudes de type forcing ou des propos déplacés/misogynes/sexistes ne sont absolument PAS TOLERES sur le serveur . Exemple: demandes déplacées , /me à caractères sexuels,etc.
